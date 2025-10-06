@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo do Milhão</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Jogo do Milhão</h1>
+        <div class="game-info">
+            <p>Pontuação Atual: <span id="score-display">R$ 0</span></p>
+            <p>Pulos Restantes: <span id="skip-count-display">5</span></p>
+            <p>Nível: <span id="level-display">1</span>/5</p>
+            <p>Tempo: <span id="timer-display">60</span>s</p>
+        </div>
+
+        <div class="question-area">
+            <p id="question-text">Carregando pergunta...</p>
+            <div class="alternatives-container">
+                <button class="alternative-btn" data-alternative="0"></button>
+                <button class="alternative-btn" data-alternative="1"></button>
+                <button class="alternative-btn" data-alternative="2"></button>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="next-button" disabled>Próxima Pergunta</button>
+            <button id="skip-button">Pular Pergunta</button>
+        </div>
+
+        <div id="game-over-modal" class="modal">
+            <div class="modal-content"></div>
+        </div>
+
+        <!-- Elementos de Áudio -->
+        <audio id="correct-sound" src="sons/correct.mp3"></audio>
+        <audio id="incorrect-sound" src="sons/incorrect.mp3"></audio>
+        <audio id="silvio-sound" src="sons/silvio.mp3"></audio>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
